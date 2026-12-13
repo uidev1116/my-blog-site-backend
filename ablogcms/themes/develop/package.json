@@ -51,12 +51,12 @@
     "leaflet-gesture-handling": "^1.2.2",
     "modal-video": "^2.4.8",
     "pdfjs-dist": "^6.5.438",
-    "query-string": "^10.0.0",
+    "query-string": "^10.0.1",
     "scroll-hint": "^1.2.10",
     "smartphoto": "^2.1.18"
   },
   "optionalDependencies": {
-    "@rollup/rollup-linux-x64-gnu": "4.69.3",
+    "@rollup/rollup-linux-x64-gnu": "4.70.2",
     "@tailwindcss/oxide-linux-x64-gnu": "^4.3.3",
     "lightningcss-linux-x64-gnu": "^1.33.0"
   }
